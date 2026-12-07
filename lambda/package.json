@@ -1,0 +1,13 @@
+{
+  "name": "jarvis-lambda",
+  "version": "1.0.0",
+  "description": "Jarvis Alexa skill Lambda function",
+  "main": "index.js",
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

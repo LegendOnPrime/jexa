@@ -1,7 +1,7 @@
 {
-  "name": "jarvis-lambda",
+  "name": "jexa-lambda",
   "version": "1.0.0",
-  "description": "Jarvis Alexa skill Lambda function",
+  "description": "Jexa Alexa skill Lambda function",
   "main": "index.js",
   "dependencies": {
     "ask-sdk-core": "^2.14.0",

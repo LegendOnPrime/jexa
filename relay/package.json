@@ -1,7 +1,7 @@
 {
-  "name": "jarvis-relay",
+  "name": "jexa-relay",
   "version": "1.0.0",
-  "description": "Jarvis relay server — bridges Alexa Lambda to Claude Code CLI",
+  "description": "Jexa relay server — bridges Alexa Lambda to Claude Code CLI",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"

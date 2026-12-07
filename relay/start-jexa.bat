@@ -1,11 +1,11 @@
 @echo off
-cd /d C:\jarvis-relay
+cd /d C:\jexa-relay
 
 echo Starting Jexa relay server...
-start /min "Jexa Relay" cmd /k "cd /d C:\jarvis-relay && node server.js"
+start /min "Jexa Relay" cmd /k "cd /d C:\jexa-relay && node server.js"
 
 echo Starting ngrok tunnel...
-start /min "Jexa ngrok" cmd /k "cd /d C:\jarvis-relay && ngrok http 3000"
+start /min "Jexa ngrok" cmd /k "cd /d C:\jexa-relay && ngrok http 3000"
 
 echo.
 echo Both windows launched (minimized).

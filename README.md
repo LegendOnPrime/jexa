@@ -1,9 +1,8 @@
 # Jexa — abandoned voice-assistant prototypes (April 2026)
 
 "Jexa" was the name of my first attempts at a voice assistant that could control my
-PC, built in mid-April 2026 and abandoned soon after. It was later replaced by
-[Jarvis](https://github.com/LegendOnPrime/jarvis), which was a fresh build, not a
-continuation of this code.
+PC, built in mid-April 2026 and abandoned soon after. It was later replaced by a
+separate, fresh build, not a continuation of this code.
 
 **Honest status: abandoned, never finished, and no test results were ever recorded.**
 This repo is a learning record. Don't deploy it as-is. See the security section.
@@ -34,7 +33,7 @@ There were two separate Jexa experiments. Only the second one survives:
 - **`relay/server.js`**: a tiny Express server with a `/run` endpoint guarded by a
   shared-secret header, plus `/health`. It needs `RELAY_SECRET`.
 - **`relay/start-jexa.bat`**: opens the relay and an ngrok tunnel in two minimized windows.
-  It expects the code in `C:\jarvis-relay` and `ngrok.exe` next to it. Neither path nor
+  It expects the code in `C:\jexa-relay` and `ngrok.exe` next to it. Neither path nor
   binary is included.
 
 ### What's missing
@@ -66,7 +65,6 @@ was ever deployed and used end-to-end. Treat all of it as unverified.
 5. **Hard limits:** 30 s per command, answers cut to 500 characters, no memory between
    requests, and the ngrok free URL changes every restart, so you'd have to update the
    Lambda's `RELAY_URL` each time.
-6. **Leftover naming:** the `package.json` files still say "jarvis-lambda" and "jarvis-relay".
 
 ## Lessons I took from it
 
@@ -74,11 +72,11 @@ was ever deployed and used end-to-end. Treat all of it as unverified.
   cleaner than hard-coded workflows, and local CUDA Whisper gave near-instant
   speech-to-text.
 - From the Alexa version: routing through Alexa + Lambda + a tunnel adds latency,
-  limits and a public attack surface. Jarvis talks to the PC directly instead.
+  limits and a public attack surface. The later build talks to the PC directly instead.
 
 ## Status
 
-**Abandoned.** Superseded by Jarvis (June 2026). Not maintained.
+**Abandoned.** Superseded by a later build (June 2026). Not maintained.
 
 ## License
 

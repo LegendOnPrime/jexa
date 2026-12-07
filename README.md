@@ -79,3 +79,7 @@ was ever deployed and used end-to-end. Treat all of it as unverified.
 ## Status
 
 **Abandoned.** Superseded by Jarvis (June 2026). Not maintained.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE). You need your own API keys and accounts for any service this code talks to. None are included.
